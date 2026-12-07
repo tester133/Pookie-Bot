@@ -1,0 +1,8 @@
+node_modules/
+sessions/
+backup/
+.env
+*.traineddata
+*.backup
+*.corrupt-*
+*.tmp
